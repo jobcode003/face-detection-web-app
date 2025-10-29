@@ -1,0 +1,77 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<title>Home</title>
+<style>
+ 
+</style>
+</head>
+
+<body>
+   <header>
+  <nav class="navbar">
+    <div class="logo">Face Detection</div>
+    <p>Real-time face and emotion detection powered by YOLO AI. Use your webcam to detect faces instantly.</p>
+    <ul class="nav-links">
+      <li><a href="#home">Home<i class="fa-solid fa-house" style="font-size: 17px;"></i></a></li>
+      <li><a href="#api">Api<i class="fa-solid fa-link fa-3x" style="font-size: 17px; ;"></i>
+</a></li>
+    </ul>
+    <div class="menu-toggle" id="mobile-menu">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </div>
+  </nav>
+</header>
+<div class="view"  id="view">
+
+    <img src="{% url 'webcam' %}" id="video-frame"/>
+    
+</div>
+ <div class="start_stop">
+
+        <button id="startBtn">Start Webcam</button>
+        <button id="stopBtn">Stop Webcam</button>
+ </div>
+<div class="how_work">
+  <h2>How It Works</h2>
+<ol>
+  <li>Click "Start Webcam" to open your webcam.</li>
+   <li>Click "Stop Webcam" to close your webcam.</li>
+  <li>Our YOLO model will detect and highlight faces in real-time!</li>
+</ol>
+
+</div>
+
+<div class="about_model">
+  <h2>About the Model</h2>
+<p>This system uses a pretrained model trained and finetuned  on a clean annotated face dataset to detect faces with high accuracy. 
+It runs efficiently in real time using OpenCV and TensorFlow integration.</p>
+
+</div>
+
+<div class="about_dev">
+  <h2>About the Developer</h2>
+<p>Developed by Job Nyaribari — Computer Science student and a Machine Learning and AI developer specializing in computer vision and Deep learning and Natural Language Processing.</p>
+</div>
+
+
+<footer>
+  <p>Contact: jobnyaribari@gmail.com</p>
+  <p>© 2025 Face Detect. All rights reserved.</p>
+</footer>
+
+
+   
+
+
+<script src="{% static 'js/script.js' %}"></script>
+</body>
+</html>
