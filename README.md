@@ -46,10 +46,10 @@ This project focuses on:
 - No deep learning–based detector (e.g., MTCNN, RetinaFace)
 
 # How to run the system
-- git clone https://github.com/jobcode003/face-detection-web-app.git
-- cd face-detection-web-app
+- `git clone https://github.com/jobcode003/face-detection-web-app.git`
+- `cd face-detection-web-app`
 # instal the dependencies
- pip install -r requirements.txt
+ `pip install -r requirements.txt`
 # run the webserver
- python manage.py runserver
+ `python manage.py runserver`
 
