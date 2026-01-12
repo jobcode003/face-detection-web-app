@@ -8,9 +8,9 @@ The primary goal is to showcase practical face detection rather than face recogn
 
 Detecting human faces accurately is a foundational task in computer vision with applications in security, surveillance, human–computer interaction, and image preprocessing pipelines.
 This project focuses on:
--Locating faces in images or video streams
--Drawing bounding boxes around detected faces
--Providing real-time or near–real-time feedback through a web interface
+- Locating faces in images or video streams
+- Drawing bounding boxes around detected faces
+- Providing real-time or near–real-time feedback through a web interface
 
 ## Features
 -Face detection from uploaded images
